@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raushan Kumar - Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <nav>
+        <button class="active" onclick="go(0,this)"><i class="fa-solid fa-house"></i></button>
+        <button onclick="go(1,this)"><i class="fa-solid fa-user"></i></button>
+        <button onclick="go(2,this)"><i class="fa-solid fa-code"></i></button>
+        <button onclick="go(3,this)"><i class="fa-solid fa-screwdriver-wrench"></i></button>
+        <button onclick="go(4,this)"><i class="fa-solid fa-address-book"></i></button>
+    </nav>
+
+    <div class="slider" id="slider">
+
+        <!-- HOME -->
+        <div class="section active navy">
+            <div class="home_box">
+                <!-- small size image -->
+                <img src="small-img.png" class="photo" onclick="openImage()">
+
+                <!-- Overlay for full size image -->
+                <div class="overlay" id="overlay" onclick="closeImage()"></div>
+
+                <!-- full size image -->
+                <img src="full-img.png" class="full-img" id="fullImage" onclick="closeImage()">
+                <h1>Raushan Kumar</h1>
+                <p class="skill_title">I am a <span id="element"></span></p>
+            </div>
+        </div>
+
+        <!-- ABOUT -->
+        <div class="section gold">
+            <div class="gold_box">
+                <div class="box-title">ABOUT</div>
+                <p>
+                    My name is <b>Raushan Kumar</b>, and I am a <b>BCA student </b>(2025–2028). I continuously focus on
+                    learning new skills and improving myself. I accept every challenge with a positive mindset and full
+                    dedication. Apart from academics, I enjoy playing video games, watching anime, and playing
+                    badminton, which help strengthen my creativity, focus, and teamwork skills.
+                </p>
+            </div>
+        </div>
+
+        <!-- SKILLS -->
+        <div class="section navy">
+            <div class="navy_boxx">
+                <div class="box-title">SKILLS</div>
+                <i class="devicon-html5-plain colored"></i>
+                <i class="devicon-css3-plain colored"></i>
+                <i class="devicon-javascript-plain colored"></i>
+                <i class="devicon-c-plain colored"></i>
+            </div>
+        </div>
+
+        <!-- PROJECTS -->
+        <div class="section gold">
+            <div class="gold_box">
+                <div class="box-title">PROJECTS</div>
+                <section class="project-slider">
+
+                    <button class="arrow left" onclick="prevProject()">&#10094;</button>
+
+                    <a id="projectLink" href="#" target="_blank" class="project-card">
+                        <img id="projectImage" src="Pro-1.png" alt="Project">
+                        <div class="overlay">
+                            <h3 id="projectTitle">Portfolio Website</h3>
+                            <p>Click to view project</p>
+                        </div>
+                    </a>
+
+                    <button class="arrow right" onclick="nextProject()">&#10095;</button>
+
+                </section>
+            </div>
+        </div>
+
+        <!-- CONTACT -->
+        <div class="section navy">
+            <div class="navy_box">
+                <div class="box-title">CONTACT</div>
+
+                <div class="contact">
+                    <div class="contact-row">
+
+                        <a href="https://wa.me/918298688061" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+
+                        <a href="https://www.instagram.com/raushan_kumar_7pr?igsh=MWtlejhwYmNnMHdvdA=="
+                            target="_blank"><i class="fa-brands fa-instagram"></i></a>
+
+                        <a href="mailto:raushan776699@gmail.com"<i class="fa-regular fa-envelope"></i></a>
+                    </div>
+
+                    <div class="address">📍📍 Bihar, India 📍📍</div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
